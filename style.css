@@ -1,0 +1,48 @@
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; 
+    text-align: center; 
+    margin-top: 40px; 
+    background-color: rgb(233, 196, 31);
+}
+
+input { 
+    padding: 5px; 
+    margin: 5px; 
+    border-radius: 30px; 
+    border: none;
+}
+
+/* Seções */
+section {
+    padding: 20px;
+    max-width: 1000px;
+    margin: 20px auto;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#textoResultado { 
+    margin-top: 15px; 
+    font-size: 18px; 
+}
+
+button { 
+    padding: 8px 15px; 
+    background-color: rgb(41, 50, 214); 
+    border-radius: 30px; 
+    border: none;
+}
+
+h2 {
+    color: #18578e;
+}
+
+/* Rodapé */
+footer {
+    background-color: #e9ecee;
+    color: rgb(249, 247, 247);
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
